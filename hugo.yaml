@@ -1,0 +1,219 @@
+baseURL: "https://vmonteiro1.github.io/"
+languageCode: "en-us"
+title: "Vera Monteiro"
+theme: hugo-profile
+
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+    - "JSON"
+
+enableRobotsTXT: true
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+params:
+  title: "Vera Monteiro"
+  description: "Vera Monteiro is a computer science student at Northwestern University who builds reliable machine learning systems, AI agents and testing tools."
+  favicon: "/images/favicon.svg"
+  animate: true
+
+  theme:
+    defaultTheme: "light"
+
+  color:
+    textColor: "#1c2430"
+    secondaryTextColor: "#5a6676"
+    textLinkColor: "#1d4f91"
+    backgroundColor: "#f6f7f9"
+    secondaryBackgroundColor: "#1d4f9114"
+    primaryColor: "#1d4f91"
+    secondaryColor: "#ffffff"
+    darkmode:
+      textColor: "#e6eaf0"
+      secondaryTextColor: "#a9b4c2"
+      textLinkColor: "#9cc0f0"
+      backgroundColor: "#0f151d"
+      secondaryBackgroundColor: "#16202b"
+      primaryColor: "#9cc0f0"
+      secondaryColor: "#16202b"
+
+  navbar:
+    align: ms-auto
+    brandName: "Vera Monteiro"
+    disableSearch: true
+    stickyNavBar:
+      enable: true
+      showOnScrollUp: true
+    menus:
+      disableAbout: false
+      disableExperience: false
+      disableEducation: false
+      disableProjects: false
+      disableAchievements: false
+      disableContact: false
+
+  hero:
+    enable: true
+    intro: "Software engineer · Northwestern CS ’27"
+    title: "Vera Monteiro."
+    subtitle: "I build machine learning systems people can rely on."
+    content: "From testing nondeterministic ML at Apple to agentic test automation at Athenahealth and LLM agents for biomechanics research, I work where AI meets engineering rigor."
+    image: /images/hero.svg
+    bottomImage:
+      enable: true
+    button:
+      enable: true
+      name: "Get in touch"
+      url: "#contact"
+      download: false
+      newPage: false
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-linkedin
+          url: https://www.linkedin.com/in/vera-monteiro-0867242a1
+        - icon: fab fa-github
+          url: https://github.com/VMonteiro1
+        - icon: fa fa-envelope
+          url: mailto:veramonteiro2027@u.northwestern.edu
+
+  about:
+    enable: true
+    title: "About Me"
+    content: |-
+      I'm a computer science student at **Northwestern University**, graduating in June 2027. I focus on making machine learning systems dependable: how to test models that don't give the same answer twice, how to make AI agents behave predictably, and how to turn research code into tools other people trust.
+
+      This past summer I was a Machine Learning Test Engineering Intern at **Apple**, building testing infrastructure for Apple Music's Playlist Playground. Before that, I built an agentic AI testing tool at **Athenahealth** that was featured at the company-wide hackathon. I'm also an undergraduate researcher in Northwestern's **Cotton Lab**, designing tools for BiomechAgent, an LLM agent that analyzes human movement data.
+
+      I'm looking for software engineering and machine learning roles starting after graduation.
+    skills:
+      enable: true
+      title: "Technologies I work with:"
+      items:
+        - "Python"
+        - "PyTorch"
+        - "LangChain & smolagents"
+        - "LLMs & AI agents"
+        - "SQL & PostgreSQL"
+        - "Flask / FastAPI"
+        - "Docker & Kubernetes"
+        - "AWS"
+        - "JavaScript & React"
+        - "Swift"
+        - "C / C++"
+        - "pytest & Playwright"
+
+  experience:
+    enable: true
+    items:
+      - company: "Apple"
+        companyUrl: "https://www.apple.com"
+        jobs:
+          - name: "Machine Learning Test Engineering Intern"
+            date: "Jun 2026 - Sep 2026"
+            info:
+              content: "Apple Services Engineering, Music Services · Cupertino, CA"
+            content: |
+              - Built a testing tool for nondeterministic machine learning systems and applied it to Playlist Playground, the Apple Music feature that generates playlists from natural-language prompts.
+              - Designed validation infrastructure to verify the tool met its functional requirements, so its results were reliable before teams adopted it.
+              - Drove adoption across multiple engineering teams, helping harden the underlying model against inconsistent outputs.
+
+      - company: "Northwestern University"
+        companyUrl: "https://www.northwestern.edu"
+        jobs:
+          - name: "Undergraduate Researcher, BiomechAgent"
+            date: "Feb 2026 - Present"
+            info:
+              content: "Cotton Lab / Intelligent Sensing and Rehabilitation (ISR) Lab · Evanston, IL"
+            content: |
+              - Designing tools for BiomechAgent, an LLM agent built on smolagents that analyzes biomechanical data from computer vision and motion capture.
+              - Built a persistent function library that lets the agent search, save, version and reuse validated analysis functions across sessions, replacing inconsistent code regeneration on every query.
+              - Developed an automatic segmentation tool that identifies movement phases in clinical mobility assessments, validated against 50 human-annotated trials, with a correction store so researcher fixes persist for future trials.
+
+      - company: "Athenahealth"
+        companyUrl: "https://www.athenahealth.com"
+        jobs:
+          - name: "Software Engineer Intern"
+            date: "Jun 2025 - Aug 2025"
+            info:
+              content: "Clinical Services and Tasks Team · Boston, MA"
+            content: |
+              - Developed an agentic AI testing tool that runs end-to-end test workflows against Athena staging environments, from login through structured test-result reporting.
+              - Engineered the agent's decision-making by combining an LLM with external API calls and explicit guidelines for predictable behavior.
+              - Built with Python, LangChain, browser use and Metis (Athena's AI hosting platform); deployed via Kubernetes on AWS.
+              - Presented at the 2025 company-wide Hackathon, where it was featured for innovation among all submissions.
+
+  education:
+    enable: true
+    index: false
+    items:
+      - title: "Bachelor of Science in Computer Science"
+        school:
+          name: "Northwestern University"
+          url: "https://www.mccormick.northwestern.edu/computer-science/"
+        date: "Sep 2023 - Jun 2027"
+        GPA: "3.64 out of 4.00 · Dean's List"
+        content: |-
+          **Relevant coursework:** Data Structures & Algorithms, Machine Learning, Deep Learning, Artificial Intelligence, Cybersecurity, Computer Systems, Discrete Math, Theory of Computation, Human-Computer Interaction
+
+          **Memberships:** Women in Computing, National Society of Black Engineers, IEEE Technical Club, Formula One Club
+
+  achievements:
+    enable: true
+    items:
+      - title: "Featured for innovation"
+        content: "My agentic AI testing tool was featured for innovation among all submissions at Athenahealth's 2025 company-wide Hackathon."
+      - title: "Adopted across teams at Apple"
+        content: "The ML testing tool I built for Apple Music was adopted by multiple engineering teams to harden Playlist Playground."
+      - title: "Dean's List"
+        content: "Recognized on the Dean's List at Northwestern University."
+
+  projects:
+    enable: true
+    items:
+      - title: "GenreScape"
+        content: "An interactive visualization, advised by Prof. Daniel Shanahan, that maps songs as overlapping, fuzzy regions in a continuous similarity space instead of discrete genres. Explore genre boundaries, find cross-genre neighbors, and compare how feature spaces shape classification."
+        image: /images/genrescape.svg
+        badges:
+          - "Python"
+          - "Librosa"
+          - "React"
+          - "Data visualization"
+
+      - title: "Real-Time ASL Recognition"
+        content: "Recognizes American Sign Language gestures in real time from live webcam input. A full computer vision pipeline: MediaPipe hand landmarks, pose normalization, temporal buffering and sliding-window modeling feeding a pretrained classifier."
+        image: /images/asl.svg
+        badges:
+          - "Python"
+          - "MediaPipe"
+          - "Computer vision"
+          - "Machine learning"
+
+      - title: "BiomechAgent Tooling"
+        content: "Research tools for an LLM agent that analyzes human movement: a versioned function library the agent reuses across sessions, and automatic movement-phase segmentation validated against 50 human-annotated clinical trials."
+        image: /images/biomech.svg
+        badges:
+          - "Python"
+          - "smolagents"
+          - "LLM agents"
+          - "Motion capture"
+
+  contact:
+    enable: true
+    content: "I'm looking for software engineering and machine learning roles starting after I graduate in June 2027. Whether you're hiring or just want to talk about ML testing and AI agents, my inbox is open."
+    btnName: "Email me"
+    btnLink: "mailto:veramonteiro2027@u.northwestern.edu"
+
+  footer:
+    recentPosts:
+      enable: false
+    socialNetworks:
+      github: https://github.com/VMonteiro1
+      linkedin: https://www.linkedin.com/in/vera-monteiro-0867242a1
+
+  terms:
+    copyright: "All rights reserved"
