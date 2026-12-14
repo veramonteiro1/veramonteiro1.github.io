@@ -178,6 +178,12 @@ params:
       - title: "GenreScape"
         content: "An interactive visualization, advised by Prof. Daniel Shanahan, that maps songs as overlapping, fuzzy regions in a continuous similarity space instead of discrete genres. Explore genre boundaries, find cross-genre neighbors, and compare how feature spaces shape classification."
         image: /images/genrescape.svg
+        featured:
+          name: View code
+          link: https://github.com/veramonteiro1/Genre_Boundary_Mapper
+        links:
+          - icon: fab fa-github
+            url: https://github.com/veramonteiro1/Genre_Boundary_Mapper
         badges:
           - "Python"
           - "Librosa"
