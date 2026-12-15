@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#13294a"/>
+  <g font-family="Helvetica,Arial,sans-serif" fill="#ffffff">
+    <text x="40" y="52" font-size="20" font-weight="700" fill-opacity=".9">Label flips at temperature 0.7</text>
+    <text x="40" y="130" font-size="17" fill-opacity=".75">Base model</text>
+    <rect x="200" y="108" width="378" height="34" rx="4" fill="#9cc0f0" fill-opacity=".55"/>
+    <text x="566" y="132" font-size="18" font-weight="700" text-anchor="end">12.6%</text>
+    <text x="40" y="200" font-size="17" fill-opacity=".75">After QLoRA</text>
+    <rect x="200" y="178" width="147" height="34" rx="4" fill="#e3b660"/>
+    <text x="360" y="202" font-size="18" font-weight="700">4.9%</text>
+  </g>
+  <g fill="#ffffff" fill-opacity=".85">
+    <circle cx="60" cy="290" r="9"/><circle cx="90" cy="290" r="9"/><circle cx="120" cy="290" r="9"/><circle cx="150" cy="290" r="9" fill="#e3b660"/><circle cx="180" cy="290" r="9"/>
+    <circle cx="210" cy="290" r="9"/><circle cx="240" cy="290" r="9" fill="#e3b660"/><circle cx="270" cy="290" r="9"/><circle cx="300" cy="290" r="9"/><circle cx="330" cy="290" r="9"/>
+  </g>
+  <text x="370" y="296" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#ffffff" fill-opacity=".7">10 samples per prompt</text>
+</svg>

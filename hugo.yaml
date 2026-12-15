@@ -175,6 +175,21 @@ params:
   projects:
     enable: true
     items:
+      - title: "LLM Consistency Lab"
+        content: "A tested toolkit that asks an LLM the same question 10 times and measures how much its answers change. QLoRA fine-tuning of Qwen2.5-1.5B cut label flips from 12.6% to 4.9% and raised accuracy from 71% to 87.5%, but I found most of the gain came from fixing the output format, and consistency on untrained tasks dropped slightly."
+        image: /images/consistency.svg
+        featured:
+          name: View code
+          link: https://github.com/veramonteiro1/llm-consistency-lab
+        badges:
+          - "PyTorch"
+          - "QLoRA / PEFT"
+          - "Hugging Face"
+          - "LLM evaluation"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/veramonteiro1/llm-consistency-lab
+
       - title: "GenreScape"
         content: "An interactive visualization, advised by Prof. Daniel Shanahan, that maps songs as overlapping, fuzzy regions in a continuous similarity space instead of discrete genres. Explore genre boundaries, find cross-genre neighbors, and compare how feature spaces shape classification."
         image: /images/genrescape.svg
