@@ -156,7 +156,6 @@ params:
           name: "Northwestern University"
           url: "https://www.mccormick.northwestern.edu/computer-science/"
         date: "Sep 2023 - Jun 2027"
-        GPA: "3.64 out of 4.00 · Dean's List"
         content: |-
           **Relevant coursework:** Data Structures & Algorithms, Machine Learning, Deep Learning, Artificial Intelligence, Cybersecurity, Computer Systems, Discrete Math, Theory of Computation, Human-Computer Interaction
 
