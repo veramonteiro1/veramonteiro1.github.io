@@ -63,7 +63,8 @@ params:
     title: "Vera Monteiro."
     subtitle: "I build machine learning systems people can rely on."
     content: "From testing nondeterministic ML at Apple to agentic test automation at Athenahealth and LLM agents for biomechanics research, I work where AI meets engineering rigor."
-    image: /images/hero.svg
+    image: /images/vera.jpg
+    roundImage: true
     bottomImage:
       enable: true
     button:
