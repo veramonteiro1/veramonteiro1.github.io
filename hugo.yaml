@@ -190,6 +190,21 @@ params:
           - icon: fab fa-github
             url: https://github.com/veramonteiro1/llm-consistency-lab
 
+      - title: "Agent Test Harness"
+        content: "A framework for testing tool-using AI agents: YAML scenarios define which tools an agent should call, with what arguments and in what order, and every run is traced and scored. Across 156 runs, Qwen2.5-3B was less reliable than 1.5B (85% vs 100% of scenarios passed), mostly by passing wrong numbers to the right tools. Reading the traces showed a third of my first-pass failures were bugs in my own checks, so I added re-scoring and regression tests."
+        image: /images/agent-harness.svg
+        featured:
+          name: View code
+          link: https://github.com/veramonteiro1/agent-test-harness
+        badges:
+          - "Python"
+          - "LLM agents"
+          - "Tool calling"
+          - "pytest"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/veramonteiro1/agent-test-harness
+
       - title: "GenreScape"
         content: "An interactive visualization, advised by Prof. Daniel Shanahan, that maps songs as overlapping, fuzzy regions in a continuous similarity space instead of discrete genres. Explore genre boundaries, find cross-genre neighbors, and compare how feature spaces shape classification."
         image: /images/genrescape.svg

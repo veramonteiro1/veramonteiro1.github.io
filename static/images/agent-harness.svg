@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#13294a"/>
+  <g font-family="Helvetica,Arial,sans-serif" fill="#ffffff">
+    <text x="40" y="52" font-size="20" font-weight="700" fill-opacity=".9">Agent trace · 13 scenarios × 5 runs</text>
+  </g>
+  <g font-family="Menlo,Consolas,monospace" font-size="16" fill="#ffffff">
+    <rect x="40" y="82" width="560" height="44" rx="6" fill="#ffffff" fill-opacity=".06"/>
+    <text x="60" y="110" fill-opacity=".85">get_weather(city="Lisbon")</text>
+    <text x="578" y="111" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#9cc0f0">PASS</text>
+    <rect x="40" y="138" width="560" height="44" rx="6" fill="#ffffff" fill-opacity=".06"/>
+    <text x="60" y="166" fill-opacity=".85">list_events → create_event</text>
+    <text x="578" y="167" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#9cc0f0">PASS</text>
+    <rect x="40" y="194" width="560" height="44" rx="6" fill="#e3b660" fill-opacity=".14" stroke="#e3b660" stroke-opacity=".6"/>
+    <text x="60" y="222" fill-opacity=".9">calculator("17.5 * 2340")</text>
+    <text x="578" y="223" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e3b660">FAIL</text>
+  </g>
+  <g font-family="Helvetica,Arial,sans-serif" fill="#ffffff">
+    <text x="40" y="292" font-size="17" fill-opacity=".75">pass^k, greedy</text>
+    <text x="220" y="292" font-size="17" fill-opacity=".9"><tspan font-weight="700">1.5B</tspan> 100%</text>
+    <text x="370" y="292" font-size="17" fill-opacity=".9"><tspan font-weight="700">3B</tspan> 85%</text>
+    <text x="40" y="324" font-size="14" fill-opacity=".55">Qwen2.5 Instruct, Colab T4</text>
+  </g>
+</svg>
