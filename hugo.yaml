@@ -61,7 +61,7 @@ params:
     enable: true
     intro: "Software engineer · Northwestern CS ’27"
     title: "Vera Monteiro."
-    subtitle: "I build machine learning systems people can rely on."
+    subtitle: "Software engineer focused on machine learning."
     content: "From testing nondeterministic ML at Apple to agentic test automation at Athenahealth and LLM agents for biomechanics research, I work where AI meets engineering rigor."
     image: /images/vera.jpg
     roundImage: true
